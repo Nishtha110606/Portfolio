@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1067" viewBox="0 0 800 1067">
+  <rect width="800" height="1067" fill="#111110"/>
+  <rect x="200" y="300" width="400" height="400" rx="4" fill="#1f1f1d"/>
+  <text x="400" y="520" text-anchor="middle" fill="#2a2a27" font-family="system-ui, sans-serif" font-size="120" font-weight="700">N</text>
+  <text x="400" y="780" text-anchor="middle" fill="#7a7770" font-family="system-ui, sans-serif" font-size="14" letter-spacing="3">YOUR PHOTO HERE</text>
+</svg>
