@@ -58,7 +58,7 @@ export default function Achievements() {
             delay={0.15}
             className="col-span-12 mt-4 text-sm leading-relaxed text-muted md:col-span-6 md:mt-0 md:text-right md:text-base flex flex-col justify-end"
           >
-            <p className="max-w-md md:ml-auto">
+            <p className="max-w-md md:ml-auto text-left md:text-right">
               Selected milestones, national validations, and industry-backed certifications earned throughout my AI engineering journey.
             </p>
           </FadeIn>

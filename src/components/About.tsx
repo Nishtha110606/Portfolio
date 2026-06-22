@@ -90,7 +90,7 @@ export default function About() {
           </div>
 
           {/* Paragraphs - Right Column */}
-          <div className="col-span-12 lg:col-span-7 flex flex-col gap-6 md:gap-8 items-start w-full order-2 lg:order-2">
+          <div className="col-span-12 lg:col-span-7 flex flex-col gap-6 md:gap-8 items-center lg:items-start w-full order-2 lg:order-2">
             {aboutDetails.paragraphs.map((para, idx) => (
               <motion.p
                 key={idx}
@@ -98,7 +98,7 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, amount: 0.2 }}
                 transition={{ duration: 0.75, ease: EASE_OUT_EXPO, delay: idx * 0.08 }}
-                className={`leading-relaxed text-muted/80 hover:text-foreground/90 transition-colors duration-300 w-full text-left ${
+                className={`leading-relaxed text-muted/80 hover:text-foreground/90 transition-colors duration-300 w-full text-center lg:text-left ${
                   idx === aboutDetails.paragraphs.length - 1
                     ? "text-lg md:text-xl font-medium text-accent/90 italic pl-0"
                     : "text-base md:text-lg"

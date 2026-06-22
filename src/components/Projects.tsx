@@ -94,7 +94,7 @@ export default function Projects() {
         </div>
 
         {/* 3-Column Horizontal Project Boxes Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 mt-12">
           {projects.map((project, index) => {
             const isSelected = selectedProject === project.id;
             
@@ -160,11 +160,11 @@ export default function Projects() {
               animate={{ height: "auto", opacity: 1 }}
               exit={{ height: 0, opacity: 0 }}
               transition={{ duration: 0.6, ease: EASE_OUT_EXPO }}
-              className="overflow-hidden border-t border-border/60 mt-16 md:mt-24 pt-16 md:pt-24"
+              className="overflow-hidden border-t border-border/60 mt-10 md:mt-24 pt-10 md:pt-24"
             >
               {/* Row 1: Large Overview Text & Simulated Browser Visual Mockup */}
-              <div className="grid grid-cols-12 gap-8 md:gap-12 items-center">
-                <div className="col-span-12 lg:col-span-7">
+              <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 md:gap-12 items-center">
+                <div className="lg:col-span-7">
                   <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-accent mb-3 block">
                     Overview
                   </span>
@@ -174,7 +174,7 @@ export default function Projects() {
                 </div>
                 
                 {/* Aivora: Abstract neural-graph SVG animation — NO browser box */}
-                <div className="col-span-12 lg:col-span-5">
+                <div className="lg:col-span-5">
                   <div className="relative aspect-[16/10] rounded-xl overflow-hidden flex items-center justify-center">
                     {/* Ambient glow */}
                     <div className="absolute inset-0" style={{ background: "radial-gradient(ellipse 80% 70% at 50% 50%, rgba(196,181,253,0.08) 0%, transparent 70%)" }} />
@@ -279,7 +279,7 @@ export default function Projects() {
               </div>
 
               {/* Row 2: Challenge & Solution Side-by-Side (Large spacing, editorial layout) */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 border-t border-border/40 mt-16 md:mt-24 pt-16 md:pt-24">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 border-t border-border/40 mt-10 md:mt-24 pt-10 md:pt-24">
                 <div>
                   <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-accent mb-3 block">
                     The Challenge
@@ -300,7 +300,7 @@ export default function Projects() {
               </div>
 
               {/* Row 3: Features & Tech Stack Grid */}
-              <div className="grid grid-cols-1 md:grid-cols-2 gap-12 md:gap-16 border-t border-border/40 mt-16 md:mt-24 pt-16 md:pt-24">
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-8 md:gap-16 border-t border-border/40 mt-10 md:mt-24 pt-10 md:pt-24">
                 {/* Features Checklist */}
                 <div>
                   <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-accent mb-4 block">
@@ -335,7 +335,7 @@ export default function Projects() {
               </div>
 
               {/* Row 4: Results highlight & Action Buttons */}
-              <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 border-t border-border/40 mt-16 md:mt-24 pt-16 md:pt-24 pb-8">
+              <div className="flex flex-col md:flex-row md:items-center justify-between gap-8 border-t border-border/40 mt-10 md:mt-24 pt-10 md:pt-24 pb-8">
                 {/* Impact / Quote */}
                 <div className="max-w-2xl">
                   <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-accent mb-2 block">
@@ -347,13 +347,13 @@ export default function Projects() {
                 </div>
 
                 {/* Action CTA Buttons */}
-                <div className="flex gap-4 shrink-0">
+                <div className="flex flex-col sm:flex-row gap-3 sm:gap-4 shrink-0 w-full sm:w-auto">
                   <Magnetic strength={0.15}>
                     <a
                       href={activeProject.github}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="glass-card bg-accent text-background font-semibold text-xs uppercase tracking-wider py-3.5 px-6 rounded-lg transition-transform hover:scale-[1.02] text-center"
+                      className="glass-card bg-accent text-background font-semibold text-xs uppercase tracking-wider py-3.5 px-6 rounded-lg transition-transform hover:scale-[1.02] text-center w-full sm:w-auto"
                     >
                       GitHub Repository
                     </a>
@@ -362,7 +362,7 @@ export default function Projects() {
                   <Magnetic strength={0.15}>
                     <a
                       href={activeProject.demo}
-                      className="glass-card font-semibold text-xs uppercase tracking-wider py-3.5 px-6 rounded-lg transition-all hover:border-accent hover:text-accent border border-border text-muted text-center"
+                      className="glass-card font-semibold text-xs uppercase tracking-wider py-3.5 px-6 rounded-lg transition-all hover:border-accent hover:text-accent border border-border text-muted text-center w-full sm:w-auto"
                     >
                       Live Demo
                     </a>

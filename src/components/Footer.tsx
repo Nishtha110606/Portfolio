@@ -53,7 +53,7 @@ export default function Footer() {
 
           <FadeIn
             delay={0.15}
-            className="col-span-12 mt-8 flex items-end justify-between md:col-span-6 md:mt-0"
+            className="col-span-12 mt-6 flex items-center justify-between md:col-span-6 md:mt-0 md:items-end"
           >
             <div className="flex items-end gap-2 opacity-40" aria-hidden="true">
               <svg

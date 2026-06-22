@@ -24,7 +24,7 @@ const timelineData = [
     nodeType: "circle",
     year: "2026",
     title: "AI & Deep Learning Intern",
-    subtitle: "Refftonix · Remote",
+    subtitle: "Refftonix · Hybrid",
     bullets: [
       "Designed and deployed end-to-end ML/DL models within a cross-functional team.",
       "Full model lifecycle: preprocessing, training, hyperparameter tuning, deployment.",
@@ -85,7 +85,7 @@ export default function Experience() {
                 <div key={item.id} className="relative w-full flex flex-col md:flex-row items-stretch">
                   
                   {/* Left Column (Desktop) */}
-                  <div className="w-full md:w-1/2 flex md:justify-end pr-8 md:pr-14 pl-12 md:pl-0">
+                  <div className="w-full md:w-1/2 flex md:justify-end pr-4 md:pr-14 pl-10 md:pl-0">
                     {isLeft ? (
                       <motion.div
                         initial={{ opacity: 0, x: -30 }}
@@ -144,7 +144,7 @@ export default function Experience() {
                   </div>
 
                   {/* Right Column (Desktop) */}
-                  <div className="w-full md:w-1/2 flex justify-start pl-12 md:pl-14">
+                  <div className="w-full md:w-1/2 flex justify-start pl-10 md:pl-14">
                     {!isLeft ? (
                       <motion.div
                         initial={{ opacity: 0, x: 30 }}

@@ -57,7 +57,7 @@ export default function Contact() {
         <div className="grid-12 items-start gap-y-12 lg:gap-y-0">
           
           {/* Left Column: Heading & Social Icons */}
-          <div className="col-span-12 lg:col-span-6 flex flex-col justify-between h-full lg:pr-8">
+          <div className="col-span-12 lg:col-span-6 flex flex-col justify-between h-full lg:pr-8 order-2 lg:order-1">
             <div>
               <FadeIn>
                 <p className="text-label mb-6 text-accent">Connect</p>
@@ -90,12 +90,12 @@ export default function Contact() {
             </div>
 
             {/* Social Icons Container with Animated Hover */}
-            <div className="mt-12 md:mt-16">
+            <div className="mt-10 md:mt-16">
               <FadeIn delay={0.6}>
                 <p className="text-label mb-4 text-muted/60">Social Profiles</p>
               </FadeIn>
               
-              <div className="flex gap-4">
+              <div className="flex gap-4 flex-wrap">
                 {/* LinkedIn */}
                 <FadeIn delay={0.65}>
                   <TiltCard maxTilt={8}>
@@ -143,7 +143,7 @@ export default function Contact() {
                   <Magnetic strength={0.1}>
                     <a
                       href={`mailto:${siteConfig.email}`}
-                      className="text-display text-[clamp(1.15rem,2.2vw,1.6rem)] text-muted transition-colors hover:text-accent relative pb-1 link-underline"
+                      className="text-display text-[clamp(0.85rem,2.2vw,1.6rem)] text-muted transition-colors hover:text-accent relative pb-1 link-underline break-all"
                     >
                       {siteConfig.email}
                     </a>
@@ -154,7 +154,7 @@ export default function Contact() {
           </div>
 
           {/* Right Column: Send Message Form */}
-          <div className="col-span-12 lg:col-span-6 lg:pl-6">
+          <div className="col-span-12 lg:col-span-6 lg:pl-6 order-1 lg:order-2">
             <FadeIn delay={0.3}>
               <div className="glass-card rounded-xl p-8 md:p-12 border border-border relative overflow-hidden group/form">
                 

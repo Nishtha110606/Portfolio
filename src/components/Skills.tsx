@@ -57,7 +57,7 @@ export default function Skills() {
         {/* ── Tabs Navigation (Header) ─────────────────────────────── */}
         <div
           ref={tabsRef}
-          className="flex flex-wrap justify-center gap-4 mb-14 pb-10 border-b border-border/25 w-full"
+          className="flex flex-wrap justify-center gap-3 mb-12 pb-8 border-b border-border/25 w-full"
         >
           {skills.map((group) => {
             const isActive = group.category === activeCategory;
@@ -94,7 +94,7 @@ export default function Skills() {
             initial={{ opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="text-display text-[clamp(2.5rem,7vw,4.5rem)] leading-none text-foreground uppercase"
+            className="text-display text-[clamp(1.8rem,7vw,4.5rem)] leading-none text-foreground uppercase"
           >
             {activeCategory}
           </motion.h2>
@@ -118,7 +118,7 @@ export default function Skills() {
               className="divide-y divide-border/20"
             >
               {activeGroup.items.map((skill, idx) => (
-                <div key={skill.name} className="py-7 flex gap-6 md:gap-8 items-start">
+                <div key={skill.name} className="py-5 md:py-7 flex gap-5 md:gap-8 items-start">
                   <span className="text-xs md:text-sm font-mono font-bold text-accent pt-1.5 tabular-nums select-none opacity-80">
                     {String(idx + 1).padStart(2, "0")}
                   </span>
